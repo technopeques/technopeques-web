@@ -1,0 +1,8 @@
+name = "technopeques-entradas"
+compatibility_date = "2026-12-19"
+pages_build_output_dir = "./public"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "technopeques"
+database_id = "REEMPLAZAR_CON_EL_ID_DE_TU_D1"
