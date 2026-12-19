@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f5efff">
+<title>Entradas | Techno Peques</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header class="top"><a class="brand" href="/">TECHNO <span>PEQUES</span></a><a href="#reservar">Entradas</a></header>
+<main>
+<section class="hero">
+  <p class="eyebrow">MÚSICA · TEATRO · DIVERSIÓN</p>
+  <h1>La música también<br>es cosa de peques.</h1>
+  <p class="intro">Un espectáculo familiar lleno de ritmo, humor y participación con DJ LOVEzno y el Profesor Ritmo.</p>
+  <a class="cta" href="#reservar">RESERVAR ENTRADAS</a>
+</section>
+<section class="event">
+  <div><p class="eyebrow">PRÓXIMO ESPECTÁCULO</p><h2 id="event-title"></h2><p id="event-description"></p></div>
+  <div class="event-meta"><p id="event-date"></p><p id="event-time"></p><p id="event-venue"></p><strong id="event-price"></strong></div>
+</section>
+<section class="booking" id="reservar">
+  <div><p class="eyebrow">TAQUILLA ONLINE</p><h2>Reserva tus entradas</h2><p>Haz una única reserva para toda la familia. Después podrás realizar un solo Bizum por el importe total.</p></div>
+  <form id="booking-form">
+    <label>Nombre y apellidos<input name="name" autocomplete="name" required maxlength="100"></label>
+    <label>Correo electrónico<input name="email" type="email" autocomplete="email" required maxlength="160"></label>
+    <label>Teléfono móvil<input name="phone" type="tel" autocomplete="tel" required maxlength="30"></label>
+    <label>Número de entradas<select name="quantity" id="quantity"></select></label>
+    <div class="total"><span>Total de la reserva</span><strong id="total">9 €</strong></div>
+    <label class="consent"><input type="checkbox" required> He leído la información de privacidad y solicito la reserva.</label>
+    <button class="cta" type="submit">CREAR RESERVA</button>
+    <p class="small" id="form-message" role="status"></p>
+  </form>
+</section>
+<section class="how"><h2>¿Cómo funciona?</h2><div class="steps"><article><b>01</b><h3>Reserva</h3><p>Indica tus datos y cuántas entradas necesitas.</p></article><article><b>02</b><h3>Bizum</h3><p>La web te mostrará el importe y el número de Bizum.</p></article><article><b>03</b><h3>Confirmación</h3><p>Cuando comprobemos el pago, recibirás tus entradas QR por WhatsApp.</p></article></div></section>
+</main>
+<footer>TECHNO PEQUES · Música para compartir en familia</footer>
+<script src="/config.js"></script><script src="/app.js"></script>
+</body></html>
