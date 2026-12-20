@@ -5,6 +5,5 @@ window.TP_CONFIG = {
   venue: "Sala Bululú · Madrid",
   priceEUR: 9,
   capacity: 40,
-  bizumPhone: "679373612",
   eventDescription: "Música, teatro, baile y diversión para toda la familia."
 };
